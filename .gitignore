@@ -1,0 +1,18 @@
+# Gradle
+.gradle/
+build/
+
+# Ignore Kotlin plugin data
+.kotlin
+
+# IDE files (IntelliJ / Eclipse / VS Code)
+.idea/
+*.iml
+.settings/
+.project
+.classpath
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
